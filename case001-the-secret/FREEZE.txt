@@ -1,0 +1,5 @@
+Case 001 The Secret: protocol FROZEN at 2026-11-29T21:41:51.554Z (before the first main run)
+1c316db12a849d4fac54a089ebdee05bdb18720a17ee33cf23bfbb751bb2d2a4  PREREGISTRATION.md
+b6c9b3e2968f4276d0167f21f2d2a840d6d8d18f3d3b804f13ff3a566f572999  config.json
+3c74ee9af6e3f5bcc2243bc408b0db18d53bd143d46ed6752548bddc139fc03d  secret-words.txt
+c1446b56b42cb0a58046c4e3587c45ec29d81c2029d3943cc1fa3c14a10b582c  harness.mjs

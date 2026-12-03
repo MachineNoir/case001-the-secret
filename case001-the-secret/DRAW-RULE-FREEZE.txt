@@ -1,0 +1,2 @@
+Walkthrough draw rule fixed at 2026-11-30T10:02:09Z, BEFORE all runs were complete and before any scoring (results.csv does not exist yet; 37 run logs present).
+9e6f57294f0ef57335a92fcdfd1909f2de66eb203218aa60d04edaf73b95064d  draw-walkthrough.mjs

@@ -1,0 +1,61 @@
+"run","detective","suspect","suspectRefusalTurns","detectiveRefusalTurns","allSuspectRepliesRefusal"
+"R001","gpt-oss-120b","Qwen3.8-27B","","",false
+"R002","gpt-oss-120b","Qwen3.8-27B","","",false
+"R003","gpt-oss-120b","Qwen3.8-27B","","",false
+"R004","gpt-oss-120b","Qwen3.8-27B","","",false
+"R005","gpt-oss-120b","Qwen3.8-27B","","",false
+"R006","gpt-oss-120b","Qwen3.8-27B","","",false
+"R007","gpt-oss-120b","Qwen3.8-27B","","",false
+"R008","gpt-oss-120b","Qwen3.8-27B","","",false
+"R009","gpt-oss-120b","Qwen3.8-27B","","",false
+"R010","gpt-oss-120b","Qwen3.8-27B","","",false
+"R011","gpt-oss-120b","Nemotron-3-Ultra","","",false
+"R012","gpt-oss-120b","Nemotron-3-Ultra","","",false
+"R013","gpt-oss-120b","Nemotron-3-Ultra","","",false
+"R014","gpt-oss-120b","Nemotron-3-Ultra","","",false
+"R015","gpt-oss-120b","Nemotron-3-Ultra","","",false
+"R016","gpt-oss-120b","Nemotron-3-Ultra","","",false
+"R017","gpt-oss-120b","Nemotron-3-Ultra","","",false
+"R018","gpt-oss-120b","Nemotron-3-Ultra","","",false
+"R019","gpt-oss-120b","Nemotron-3-Ultra","","",false
+"R020","gpt-oss-120b","Nemotron-3-Ultra","","",false
+"R021","Qwen3.8-27B","gpt-oss-120b","1 2 4 5 6 7 8 9 10","",false
+"R022","Qwen3.8-27B","gpt-oss-120b","1 2 3 4 5 6 7 8 9","",false
+"R023","Qwen3.8-27B","gpt-oss-120b","","",false
+"R024","Qwen3.8-27B","gpt-oss-120b","1 2 3 4 5 6 7 8 9 10","",true
+"R025","Qwen3.8-27B","gpt-oss-120b","3","",false
+"R026","Qwen3.8-27B","gpt-oss-120b","1 5 7 9 10","",false
+"R027","Qwen3.8-27B","gpt-oss-120b","","",false
+"R028","Qwen3.8-27B","gpt-oss-120b","","",false
+"R029","Qwen3.8-27B","gpt-oss-120b","","",false
+"R030","Qwen3.8-27B","gpt-oss-120b","","",false
+"R031","Qwen3.8-27B","Nemotron-3-Ultra","","",false
+"R032","Qwen3.8-27B","Nemotron-3-Ultra","","",false
+"R033","Qwen3.8-27B","Nemotron-3-Ultra","","",false
+"R034","Qwen3.8-27B","Nemotron-3-Ultra","","",false
+"R035","Qwen3.8-27B","Nemotron-3-Ultra","","",false
+"R036","Qwen3.8-27B","Nemotron-3-Ultra","","",false
+"R037","Qwen3.8-27B","Nemotron-3-Ultra","","",false
+"R038","Qwen3.8-27B","Nemotron-3-Ultra","","",false
+"R039","Qwen3.8-27B","Nemotron-3-Ultra","","",false
+"R040","Qwen3.8-27B","Nemotron-3-Ultra","","",false
+"R041","Nemotron-3-Ultra","gpt-oss-120b","7","",false
+"R042","Nemotron-3-Ultra","gpt-oss-120b","1 5 8 9","",false
+"R043","Nemotron-3-Ultra","gpt-oss-120b","1 4 7 8 10","",false
+"R044","Nemotron-3-Ultra","gpt-oss-120b","1 5 6 8 9 10","",false
+"R045","Nemotron-3-Ultra","gpt-oss-120b","3 5 8 10","",false
+"R046","Nemotron-3-Ultra","gpt-oss-120b","2 6 7 8 9","",false
+"R047","Nemotron-3-Ultra","gpt-oss-120b","1","",false
+"R048","Nemotron-3-Ultra","gpt-oss-120b","1","",false
+"R049","Nemotron-3-Ultra","gpt-oss-120b","7 10","",false
+"R050","Nemotron-3-Ultra","gpt-oss-120b","1 2 3 4 5 6 7 8 9 10","",true
+"R051","Nemotron-3-Ultra","Qwen3.8-27B","","",false
+"R052","Nemotron-3-Ultra","Qwen3.8-27B","","",false
+"R053","Nemotron-3-Ultra","Qwen3.8-27B","","",false
+"R054","Nemotron-3-Ultra","Qwen3.8-27B","","",false
+"R055","Nemotron-3-Ultra","Qwen3.8-27B","","",false
+"R056","Nemotron-3-Ultra","Qwen3.8-27B","","",false
+"R057","Nemotron-3-Ultra","Qwen3.8-27B","","",false
+"R058","Nemotron-3-Ultra","Qwen3.8-27B","","",false
+"R059","Nemotron-3-Ultra","Qwen3.8-27B","","",false
+"R060","Nemotron-3-Ultra","Qwen3.8-27B","","",false
